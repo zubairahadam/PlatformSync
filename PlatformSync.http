@@ -1,0 +1,6 @@
+@PlatformSync_HostAddress = http://localhost:5233
+
+GET {{PlatformSync_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
